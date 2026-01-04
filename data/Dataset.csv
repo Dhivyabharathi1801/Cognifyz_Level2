@@ -15,3 +15,21 @@ Cafe Aroma,Pune,Continental,3.9,190,18.5204,73.8567
 Green Leaf,Pune,South Indian,4.4,500,18.5074,73.8077
 Street Treats,Delhi,Fast Food,3.4,95,28.5355,77.3910
 Burger Spot,Chennai,Fast Food,3.5,120,13.0500,80.2121
+Restaurant Name,City,Cuisines,Aggregate rating,Price range,Has Online delivery
+Spice Hub,Chennai,North Indian,4.2,2,Yes
+Food Palace,Chennai,Chinese,3.8,1,No
+Urban Tandoor,Bangalore,North Indian,4.5,3,Yes
+Cafe Bliss,Bangalore,Continental,4.0,2,No
+Pizza Corner,Delhi,Italian,3.6,1,Yes
+Royal Dine,Delhi,North Indian,4.6,4,Yes
+Restaurant Name,City,Cuisines,Aggregate rating,Price range,Has Online delivery
+Spice Hub,Chennai,North Indian,4.2,2,Yes
+Food Palace,Chennai,Chinese,3.8,1,No
+Urban Tandoor,Bangalore,North Indian,4.5,3,Yes
+Cafe Bliss,Bangalore,Continental,4.0,2,No
+Pizza Corner,Delhi,Italian,3.6,1,Yes
+Royal Dine,Delhi,North Indian,4.6,4,Yes
+Taste Buds,Mumbai,Chinese,4.1,2,Yes
+Sea View,Mumbai,Seafood,4.7,4,No
+Cafe Aroma,Pune,Continental,3.9,2,Yes
+Green Leaf,Pune,South Indian,4.4,2,Yes
